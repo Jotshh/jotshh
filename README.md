@@ -10,7 +10,7 @@
   <h1>Developer <img data-importer="image" height="25" src="https://upload.wikimedia.org/wikipedia/commons/8/81/Weg_logo_blue_vector.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"  />
 </h1>
   
-<p data-importer="text" align="center">Javascript | Nest.js | Node.js | React Native | TypeScript | Firebase | Python | C</p>
+<p data-importer="text" align="center">Javascript | Next.js | Node.js | React Native | TypeScript | Firebase | Python | C</p>
 </div>
 
 ###
@@ -39,7 +39,7 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="40" alt="nestjs logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
   <img width="12" />
